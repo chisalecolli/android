@@ -1,0 +1,2 @@
+# android
+for compiling 
